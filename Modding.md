@@ -295,5 +295,3 @@ Every player of a session needs the same cars. Returns the car number, -1 when r
 When host ticks mods to send (Mods > Sent chip = Yes): MWCoop (1) lists DLLs, (2) computes SHA-256, (3) sends via lobby file channel (TCP), (4) guests receive in `MWCoop\mods-received\<sessionId>`, (5) at launch, MSCLoader loads these DLLs with priority over normal Mods folder.
 
 **Sent list format (host → guest):** JSON array: `{ "path": "ModName.dll", "hash": "sha256...", "size": 12345, "configHash": "sha256..." }`. `configHash` = hash of mod's config file (if any), to detect settings changes.
-
-**Make a mod MWCoop-compatible:** Mod adding objects/vehicles to sync: contact team on Discord (#suggestions) with Nexus link. MWCoop can sync needed states (doors, engine, inventory…). Local-only mod (graphics, UI, cheats): already works in co-op without changes. Avoid: MOP (turns objects on/off far from player), Toiveradio Enhanced (each player gets own radio).
