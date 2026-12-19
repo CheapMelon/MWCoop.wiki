@@ -14,5 +14,4 @@
 ### Links
 
 * [GitHub Repository](https://github.com/CheapMelon/MWCoop)
-* [Discord](https://discord.gg/mwcoop)
 * [Releases](https://github.com/CheapMelon/MWCoop/releases)
