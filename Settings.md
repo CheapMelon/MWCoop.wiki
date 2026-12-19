@@ -34,4 +34,4 @@ All keys configurable (Settings > Keys): F10, T, M, V, N, F5, F8, F7, Esc, Tab, 
 
 ## Logging
 
-Logs > Debug mode: detailed logs. Creates a zip (`launcher.log` + `game.log`) to send on Discord (#bug-reports).
+Logs > Debug mode: detailed logs. Creates a zip (`launcher.log` + `game.log`) to send on GitHub issues.
