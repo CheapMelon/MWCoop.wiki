@@ -54,5 +54,4 @@ MWCoop adds multiplayer to My Winter Car and My Summer Car. It synchronizes the 
 ## Links
 
 - [GitHub Repository](https://github.com/CheapMelon/MWCoop)
-- [Discord](https://discord.gg/mwcoop) — #bug-reports, #suggestions
 - [Releases](https://github.com/CheapMelon/MWCoop/releases)
